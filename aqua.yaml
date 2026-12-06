@@ -13,5 +13,5 @@ registries:
 packages:
 - name: astral-sh/uv@0.13.13
 - name: go-task/task@v3.54.0
-- name: evilmartians/lefthook@v2.2.4
+- name: evilmartians/lefthook@v2.3.1
 - name: biomejs/biome@cli/v1.9.4
